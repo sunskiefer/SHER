@@ -1,0 +1,1088 @@
+[
+ {
+  "name": "INIT",
+  "set": {}
+ },
+ {
+  "name": "SHERMAN CLASSIC",
+  "set": {
+   "input": 8.5,
+   "f1_freq": 4.5,
+   "f1_reso": 7,
+   "f2_freq": 6,
+   "f2_reso": 6,
+   "f2_lbh": 5,
+   "par_ser": 3,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "BURN HARMONICS",
+  "set": {
+   "input": 9.5,
+   "harm": "2",
+   "f1_freq": 5,
+   "f1_reso": 8.5,
+   "f2_reso": 7,
+   "par_ser": 6,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "SCREAM SERIAL",
+  "set": {
+   "input": 9,
+   "par_ser": 10,
+   "f1_freq": 5.5,
+   "f1_reso": 8.8,
+   "f2_freq": 4.5,
+   "f2_reso": 8.5,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "DUAL BANDPASS",
+  "set": {
+   "input": 7,
+   "f1_lbh": 5,
+   "f2_lbh": 5,
+   "f1_freq": 4,
+   "f2_freq": 6.5,
+   "f1_reso": 7,
+   "f2_reso": 7,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "NOTCH WIDE",
+  "set": {
+   "input": 7,
+   "f1_lbh": 5,
+   "f1_corr": 10,
+   "f2_lbh": 5,
+   "f2_corr": 10,
+   "f1_freq": 5,
+   "f2_freq": 6,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "PHASEY CORR",
+  "set": {
+   "input": 7,
+   "f1_lbh": 4,
+   "f1_corr": 8,
+   "f2_lbh": 6,
+   "f2_corr": 2,
+   "lfo_speed": 2.5,
+   "lfo_depth": 3,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "HIGHPASS HAZE",
+  "set": {
+   "input": 7.5,
+   "f1_lbh": 10,
+   "f2_lbh": 10,
+   "f1_freq": 4,
+   "f2_freq": 5,
+   "f1_reso": 6,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "OCTAVE LOCK",
+  "set": {
+   "harm": "2",
+   "f1_freq": 5,
+   "f1_reso": 7.5,
+   "f2_reso": 7.5,
+   "input": 8,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "FIFTH LOCK",
+  "set": {
+   "harm": "1.5",
+   "f1_freq": 5.5,
+   "f1_reso": 7.5,
+   "f2_reso": 7.5,
+   "input": 8,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "SUB HARMONIC 4",
+  "set": {
+   "harm": "4",
+   "f1_freq": 6.5,
+   "f1_reso": 8,
+   "f2_reso": 8,
+   "input": 8,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "SIXTEEN DOWN",
+  "set": {
+   "harm": "16",
+   "f1_freq": 8,
+   "f1_reso": 8.5,
+   "f2_reso": 8.5,
+   "input": 8.5,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "TUBE BREATH",
+  "set": {
+   "input": 9,
+   "output": -4,
+   "f1_freq": 7,
+   "f1_reso": 3,
+   "f2_freq": 8,
+   "f2_reso": 3,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "SQUELCH BASS",
+  "set": {
+   "input": 8.5,
+   "f1_freq": 3.2,
+   "f1_reso": 8,
+   "f1_env": 0.7,
+   "f2_freq": 4.2,
+   "f2_env": 0.5,
+   "adsr_a": 0,
+   "adsr_d": 3.0,
+   "adsr_s": -1.5,
+   "adsr_r": 2
+  }
+ },
+ {
+  "name": "ROUND BASS",
+  "set": {
+   "input": 8.5,
+   "f1_freq": 3.8,
+   "f1_reso": 6.5,
+   "f1_env": 0.7,
+   "f2_freq": 4.8,
+   "f2_env": 0.5,
+   "adsr_a": 0,
+   "adsr_d": 3.4,
+   "adsr_s": -1.5,
+   "adsr_r": 2
+  }
+ },
+ {
+  "name": "RUBBER BASS",
+  "set": {
+   "input": 8.5,
+   "f1_freq": 2.8,
+   "f1_reso": 9,
+   "f1_env": 0.7,
+   "f2_freq": 3.8,
+   "f2_env": 0.5,
+   "adsr_a": 0,
+   "adsr_d": 3.8,
+   "adsr_s": -1.5,
+   "adsr_r": 2
+  }
+ },
+ {
+  "name": "ACID BASS",
+  "set": {
+   "input": 8.5,
+   "f1_freq": 4.2,
+   "f1_reso": 7.5,
+   "f1_env": 0.7,
+   "f2_freq": 5.2,
+   "f2_env": 0.5,
+   "adsr_a": 0,
+   "adsr_d": 4.2,
+   "adsr_s": -1.5,
+   "adsr_r": 2
+  }
+ },
+ {
+  "name": "BASS WOBBLE",
+  "set": {
+   "input": 8,
+   "f1_freq": 3.5,
+   "f1_reso": 7.5,
+   "lfo_speed": 3.4,
+   "lfo_depth": 6,
+   "par_ser": 4,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "BASS FOLLOW",
+  "set": {
+   "input": 8,
+   "mod_src": "FOLLOWER",
+   "fol_sens": 2,
+   "f1_freq": 3,
+   "f1_reso": 7,
+   "f1_env": 0.9,
+   "fol_a": 1,
+   "fol_r": 3,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "SUB TRACKER",
+  "set": {
+   "track": "TRACK LOW",
+   "f2_freq": 5,
+   "f2_reso": 7,
+   "harm": "2",
+   "input": 8,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "BASS DRIVE SER",
+  "set": {
+   "input": 9.5,
+   "par_ser": 8,
+   "f1_freq": 4,
+   "f2_freq": 3.5,
+   "f1_reso": 6,
+   "f2_reso": 6,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "DRUM SMASH",
+  "set": {
+   "input": 9,
+   "f1_freq": 6,
+   "f1_reso": 6,
+   "f2_freq": 7,
+   "ar_a": 0,
+   "ar_r": 2.5,
+   "f1_env": 0.5,
+   "adsr_d": 2.5,
+   "adsr_s": -2
+  }
+ },
+ {
+  "name": "KICK THUMP",
+  "set": {
+   "input": 9,
+   "f1_freq": 3,
+   "f1_reso": 8,
+   "f2_freq": 4,
+   "ar_a": 0,
+   "ar_r": 3,
+   "f1_env": 0.5,
+   "adsr_d": 2.5,
+   "adsr_s": -2
+  }
+ },
+ {
+  "name": "SNARE CRACK",
+  "set": {
+   "input": 9,
+   "f1_freq": 7,
+   "f1_reso": 5,
+   "f2_freq": 8,
+   "ar_a": 0,
+   "ar_r": 1.5,
+   "f1_env": 0.5,
+   "adsr_d": 2.5,
+   "adsr_s": -2
+  }
+ },
+ {
+  "name": "HAT FIZZ",
+  "set": {
+   "input": 9,
+   "f1_freq": 8.5,
+   "f1_reso": 6,
+   "f2_freq": 9.5,
+   "ar_a": 0,
+   "ar_r": 1,
+   "f1_env": 0.5,
+   "adsr_d": 2.5,
+   "adsr_s": -2
+  }
+ },
+ {
+  "name": "LOOP CRUNCH",
+  "set": {
+   "input": 9,
+   "f1_freq": 5.5,
+   "f1_reso": 5,
+   "f2_freq": 6.5,
+   "ar_a": 0,
+   "ar_r": 3.5,
+   "f1_env": 0.5,
+   "adsr_d": 2.5,
+   "adsr_s": -2
+  }
+ },
+ {
+  "name": "BREAK PUMP",
+  "set": {
+   "input": 9,
+   "f1_freq": 4.5,
+   "f1_reso": 7,
+   "f2_freq": 5.5,
+   "ar_a": 0,
+   "ar_r": 2,
+   "f1_env": 0.5,
+   "adsr_d": 2.5,
+   "adsr_s": -2
+  }
+ },
+ {
+  "name": "DRUM FOLLOW",
+  "set": {
+   "mod_src": "FOLLOWER",
+   "fol_sens": 1.5,
+   "f1_env": 0.8,
+   "f2_env": -0.6,
+   "input": 8.5,
+   "f1_freq": 4,
+   "f1_reso": 7
+  }
+ },
+ {
+  "name": "DRUM AM RING",
+  "set": {
+   "am": 6,
+   "input": 8,
+   "f1_freq": 6,
+   "f2_freq": 4,
+   "f1_reso": 5,
+   "f2_reso": 6
+  }
+ },
+ {
+  "name": "DIRTY PADS",
+  "set": {
+   "input": 7.5,
+   "f1_freq": 5,
+   "f1_reso": 6,
+   "lfo_speed": 1.5,
+   "lfo_depth": 4,
+   "par_ser": 2,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "SLOW SWEEP",
+  "set": {
+   "lfo_speed": 1,
+   "lfo_depth": 8,
+   "f1_freq": 4.5,
+   "f1_reso": 7,
+   "f2_freq": 5.5,
+   "f2_reso": 6,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "GLACIAL",
+  "set": {
+   "lfo_speed": 0.5,
+   "lfo_depth": 7,
+   "f1_lbh": 5,
+   "f2_lbh": 5,
+   "f1_reso": 7.5,
+   "f2_reso": 7.5,
+   "harm": "1.5",
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "SWELL ADSR",
+  "set": {
+   "adsr_a": 5,
+   "adsr_d": 6,
+   "adsr_s": 2,
+   "adsr_r": 6,
+   "f1_env": 0.8,
+   "f2_env": 0.6,
+   "f1_freq": 3.5,
+   "f1_reso": 6,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "PAD FOLLOW SOFT",
+  "set": {
+   "mod_src": "FOLLOWER",
+   "fol_sens": 3,
+   "fol_a": 6,
+   "fol_r": 7,
+   "f1_env": 0.7,
+   "f1_freq": 3.5,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "STRING SENSITRIG",
+  "set": {
+   "sens_lim": "SENSITRIG",
+   "adsr_a": 4,
+   "adsr_r": 5,
+   "f1_env": 0.6,
+   "f1_freq": 4,
+   "f1_reso": 6,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "TRACK LEAD",
+  "set": {
+   "track": "TRACK",
+   "f2_freq": 5.5,
+   "f2_reso": 8,
+   "harm": "2",
+   "input": 8.5,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "TRACK FIFTH",
+  "set": {
+   "track": "TRACK",
+   "f2_freq": 5,
+   "f2_reso": 8,
+   "harm": "1.5",
+   "input": 8.5,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "TRACK LO GROWL",
+  "set": {
+   "track": "TRACK LOW",
+   "f2_freq": 5,
+   "f2_reso": 8.5,
+   "input": 9,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "PLUS OCTAVE",
+  "set": {
+   "transpose": "+ OCTAVE",
+   "f1_freq": 4.5,
+   "f1_reso": 7,
+   "f2_reso": 7,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "PLUS QUINT DIRT",
+  "set": {
+   "transpose": "+ QUINT",
+   "f1_freq": 4.5,
+   "f1_reso": 7.5,
+   "f2_reso": 7.5,
+   "input": 8.5,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "OCT FILTERS",
+  "set": {
+   "transpose": "+ OCTAVE",
+   "harm": "2",
+   "f1_freq": 4,
+   "f1_reso": 8,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "FM GRIT",
+  "set": {
+   "fm": 3,
+   "input": 8,
+   "f1_freq": 5,
+   "f1_reso": 6,
+   "f2_freq": 6,
+   "f2_reso": 5,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "FM GROWL",
+  "set": {
+   "fm": 5,
+   "input": 8,
+   "f1_freq": 5,
+   "f1_reso": 6,
+   "f2_freq": 6,
+   "f2_reso": 5,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "FM METAL",
+  "set": {
+   "fm": 7,
+   "input": 8,
+   "f1_freq": 5,
+   "f1_reso": 6,
+   "f2_freq": 6,
+   "f2_reso": 5,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "FM CHAOS",
+  "set": {
+   "fm": 10,
+   "input": 8,
+   "f1_freq": 5,
+   "f1_reso": 6,
+   "f2_freq": 6,
+   "f2_reso": 5,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "FM QUINT",
+  "set": {
+   "fm": 5,
+   "fm_src_sh": "QUINT",
+   "f1_freq": 5,
+   "f1_reso": 7,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "FM TRACKED",
+  "set": {
+   "fm": 4,
+   "fm_src_sh": "TRACK",
+   "f1_freq": 5,
+   "f1_reso": 7,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "FM SIDECHAIN R",
+  "set": {
+   "fm_src": "SC",
+   "fm": 6,
+   "fm_sc": 6,
+   "f1_freq": 5,
+   "f1_reso": 6,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "AM BELLS",
+  "set": {
+   "am": 3,
+   "f1_freq": 6,
+   "f2_freq": 4.5,
+   "f1_reso": 6,
+   "f2_reso": 7,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "AM RING",
+  "set": {
+   "am": 6,
+   "f1_freq": 6,
+   "f2_freq": 4.5,
+   "f1_reso": 6,
+   "f2_reso": 7,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "AM BROKEN",
+  "set": {
+   "am": 9,
+   "f1_freq": 6,
+   "f2_freq": 4.5,
+   "f1_reso": 6,
+   "f2_reso": 7,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "AM SIDECHAIN R",
+  "set": {
+   "am_src": "SC",
+   "am": 6,
+   "am_sc": 6,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "LFO SLOW WAH",
+  "set": {
+   "lfo_speed": 2,
+   "lfo_depth": 5,
+   "f1_freq": 5,
+   "f1_reso": 7,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "LFO WOBBLE",
+  "set": {
+   "lfo_speed": 3.5,
+   "lfo_depth": 6,
+   "f1_freq": 5,
+   "f1_reso": 7,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "LFO TREMBLE",
+  "set": {
+   "lfo_speed": 5,
+   "lfo_depth": 4,
+   "f1_freq": 5,
+   "f1_reso": 7,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "LFO AUDIO BUZZ",
+  "set": {
+   "lfo_speed": 7.5,
+   "lfo_depth": 3,
+   "f1_freq": 5,
+   "f1_reso": 7,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "LFO AUDIO FM",
+  "set": {
+   "lfo_speed": 8.5,
+   "lfo_depth": 2,
+   "f1_freq": 5,
+   "f1_reso": 7,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "LFO SYNC 1 BAR",
+  "set": {
+   "lfo_sync": "ON",
+   "lfo_speed": 2.2,
+   "lfo_depth": 6,
+   "f1_freq": 4.5,
+   "f1_reso": 7,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "LFO SYNC 1/8",
+  "set": {
+   "lfo_sync": "ON",
+   "lfo_speed": 4.3,
+   "lfo_depth": 5,
+   "f1_freq": 4.5,
+   "f1_reso": 7,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "LFO SYNC 1/16",
+  "set": {
+   "lfo_sync": "ON",
+   "lfo_speed": 4.6,
+   "lfo_depth": 4,
+   "f1_freq": 5,
+   "f1_reso": 6,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "LFO RESTART AR",
+  "set": {
+   "ar_trig": "AR TRIG",
+   "lfo_speed": 3.5,
+   "lfo_depth": 6,
+   "ar_a": 0,
+   "ar_r": 4,
+   "f1_freq": 4.5,
+   "f1_reso": 7
+  }
+ },
+ {
+  "name": "ADSR SPEEDS LFO",
+  "set": {
+   "a2spd": 3,
+   "a2dep": 0.5,
+   "lfo_speed": 3,
+   "lfo_depth": 4,
+   "adsr_a": 3,
+   "adsr_r": 4,
+   "f1_freq": 4.5,
+   "f1_reso": 6
+  }
+ },
+ {
+  "name": "LFO BLEED THROB",
+  "set": {
+   "lfo_bleed": 4,
+   "lfo_speed": 7,
+   "input": 8,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "FOLLOW ME",
+  "set": {
+   "mod_src": "FOLLOWER",
+   "fol_sens": 1,
+   "f1_env": 0.9,
+   "f1_freq": 4,
+   "f1_reso": 7,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "FOLLOW HARD",
+  "set": {
+   "mod_src": "FOLLOWER",
+   "fol_sens": 2.5,
+   "f1_env": 0.9,
+   "f1_freq": 4,
+   "f1_reso": 7,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "FOLLOW INVERTED",
+  "set": {
+   "mod_src": "FOLLOWER",
+   "fol_sens": 2,
+   "f1_env": -0.9,
+   "f1_freq": 6.5,
+   "f1_reso": 7,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "FOL BASS FOCUS",
+  "set": {
+   "mod_src": "FOLLOWER",
+   "fol_sens": 2,
+   "fol_focus": -0.8,
+   "f1_env": 0.8,
+   "f1_freq": 4,
+   "f1_reso": 7,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "FOL HATS FOCUS",
+  "set": {
+   "mod_src": "FOLLOWER",
+   "fol_sens": 2,
+   "fol_focus": 0.8,
+   "f1_env": 0.8,
+   "f1_freq": 5,
+   "f1_reso": 6,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "FOL SLOW GLIDE",
+  "set": {
+   "mod_src": "FOLLOWER",
+   "fol_sens": 2,
+   "fol_a": 6,
+   "fol_r": 8,
+   "f1_env": 0.8,
+   "f2_env": 0.6,
+   "f1_freq": 4,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "PLUCK DOWN",
+  "set": {
+   "adsr_a": 0,
+   "adsr_d": 2,
+   "adsr_s": -3,
+   "adsr_r": 1.5,
+   "f1_env": 0.8,
+   "f1_freq": 4,
+   "f1_reso": 7
+  }
+ },
+ {
+  "name": "PLUCK UP NEG",
+  "set": {
+   "adsr_a": 0,
+   "adsr_d": 2.5,
+   "adsr_s": -2,
+   "adsr_r": 2,
+   "f1_env": -0.7,
+   "f1_freq": 7,
+   "f1_reso": 7
+  }
+ },
+ {
+  "name": "SLOW ATK OPEN",
+  "set": {
+   "adsr_a": 6,
+   "adsr_d": 5,
+   "adsr_s": 3,
+   "adsr_r": 5,
+   "f1_env": 0.9,
+   "f1_freq": 3
+  }
+ },
+ {
+  "name": "GATED STABS",
+  "set": {
+   "ar_a": 0,
+   "ar_r": 1,
+   "adsr_d": 2,
+   "f1_env": 0.6,
+   "f1_freq": 4.5,
+   "f1_reso": 6,
+   "trig": -40
+  }
+ },
+ {
+  "name": "LONG TAILS",
+  "set": {
+   "ar_a": 1,
+   "ar_r": 7,
+   "adsr_r": 7,
+   "f1_env": 0.5,
+   "f1_freq": 4,
+   "f1_reso": 6
+  }
+ },
+ {
+  "name": "SWELLS AR",
+  "set": {
+   "ar_a": 5,
+   "ar_r": 6,
+   "f1_freq": 5,
+   "f1_reso": 5
+  }
+ },
+ {
+  "name": "VINTAGE MEAS",
+  "set": {
+   "character": "MEASURED",
+   "input": 8.5,
+   "f1_freq": 5,
+   "f1_reso": 6
+  }
+ },
+ {
+  "name": "AGED UNIT",
+  "set": {
+   "character": "AGED",
+   "input": 8.5,
+   "f1_freq": 5,
+   "f1_reso": 6
+  }
+ },
+ {
+  "name": "HUMMING BOX",
+  "set": {
+   "character": "CUSTOM",
+   "hum": 6,
+   "noise": 5,
+   "input": 8,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "ASYM OUT1 FUZZ",
+  "set": {
+   "character": "CUSTOM",
+   "asym": 0.8,
+   "input": 9,
+   "f1_freq": 5,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "HI BOOST BITE",
+  "set": {
+   "hi_eq": "HI BOOST",
+   "input": 8.5,
+   "f1_freq": 6,
+   "f1_reso": 6,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "HI CUT WARM",
+  "set": {
+   "hi_eq": "HI CUT",
+   "input": 9,
+   "f1_freq": 4,
+   "f1_reso": 6,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "LIMIT SELF OSC",
+  "set": {
+   "sens_lim": "LIMIT",
+   "input": 9.5,
+   "f1_reso": 9.5,
+   "f2_reso": 9,
+   "f1_freq": 5,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "SELF OSC PAIR",
+  "set": {
+   "f1_reso": 10,
+   "f2_reso": 10,
+   "harm": "1.5",
+   "input": 5,
+   "f1_freq": 5,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "PRE EQ THIN",
+  "set": {
+   "pre_eq": "ON",
+   "eq_low": -12,
+   "eq_hi": 4,
+   "input": 8.5,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "PRE EQ FAT",
+  "set": {
+   "pre_eq": "ON",
+   "eq_low": 8,
+   "eq_mid": -4,
+   "input": 8.5,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "MAX DRIVE",
+  "set": {
+   "input": 10,
+   "output": -8,
+   "f1_freq": 6,
+   "f1_reso": 5,
+   "f2_freq": 7,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "PARALLEL BLEND",
+  "set": {
+   "out1_main": 1,
+   "f1_freq": 4,
+   "f2_freq": 7,
+   "f1_lbh": 0,
+   "f2_lbh": 10,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "HALF SERIAL",
+  "set": {
+   "par_ser": 5,
+   "f1_freq": 5,
+   "f2_freq": 4,
+   "f1_reso": 7,
+   "f2_reso": 7,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "WET DRY 50",
+  "set": {
+   "byp_eff": 5,
+   "f1_freq": 4.5,
+   "f1_reso": 7,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "MAIN ONLY MONO",
+  "set": {
+   "outputs": "MAIN",
+   "f2_freq": 5,
+   "f2_reso": 7,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "OUT1 ONLY MONO",
+  "set": {
+   "outputs": "OUT1",
+   "f1_freq": 5,
+   "f1_reso": 7,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "STEREO TRUE",
+  "set": {
+   "stereo_in": "ON",
+   "f1_freq": 5,
+   "f1_reso": 6,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "WIDE SPLIT",
+  "set": {
+   "width": 1.8,
+   "f1_freq": 4,
+   "f2_freq": 6.5,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "SAFE LIMITED",
+  "set": {
+   "safety": "LIMIT",
+   "ceiling": -1,
+   "input": 9,
+   "output": 6,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "SOFT CLIPPED",
+  "set": {
+   "safety": "SOFT CLIP",
+   "ceiling": -3,
+   "input": 9.5,
+   "output": 6,
+   "ar_on": "OFF"
+  }
+ },
+ {
+  "name": "MAX VAR 01",
+  "set": {
+   "input": 10,
+   "output": -8,
+   "f1_freq": 4.9,
+   "f1_reso": 4.0,
+   "f2_freq": 7.6,
+   "ar_on": "OFF"
+  }
+ }
+]

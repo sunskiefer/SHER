@@ -1,0 +1,919 @@
+{
+ "name": "SHER",
+ "params": [
+  {
+   "key": "input",
+   "name": "INPUT",
+   "min": 0,
+   "max": 10,
+   "default": 8
+  },
+  {
+   "key": "fm",
+   "name": "FM",
+   "min": 0,
+   "max": 10,
+   "default": 0
+  },
+  {
+   "key": "trig",
+   "name": "TRIG",
+   "min": -90,
+   "max": 0,
+   "default": -58,
+   "unit": "dB"
+  },
+  {
+   "key": "adsr_a",
+   "name": "A",
+   "min": 0,
+   "max": 10,
+   "default": 0
+  },
+  {
+   "key": "adsr_d",
+   "name": "D",
+   "min": 0,
+   "max": 10,
+   "default": 0
+  },
+  {
+   "key": "adsr_s",
+   "name": "S",
+   "min": -5,
+   "max": 5,
+   "default": 0
+  },
+  {
+   "key": "adsr_r",
+   "name": "R",
+   "min": 0,
+   "max": 10,
+   "default": 0
+  },
+  {
+   "key": "fol_sens",
+   "name": "SENS.",
+   "min": -5,
+   "max": 5,
+   "default": 0
+  },
+  {
+   "key": "lfo_speed",
+   "name": "SPEED",
+   "min": 0,
+   "max": 10,
+   "default": 6
+  },
+  {
+   "key": "lfo_depth",
+   "name": "DEPTH",
+   "min": -10,
+   "max": 10,
+   "default": 0
+  },
+  {
+   "key": "am",
+   "name": "AM",
+   "min": 0,
+   "max": 10,
+   "default": 0
+  },
+  {
+   "key": "ar_a",
+   "name": "AR A",
+   "min": 0,
+   "max": 10,
+   "default": 0
+  },
+  {
+   "key": "ar_r",
+   "name": "AR R",
+   "min": 0,
+   "max": 10,
+   "default": 4
+  },
+  {
+   "key": "par_ser",
+   "name": "PAR SER",
+   "min": 0,
+   "max": 10,
+   "default": 0
+  },
+  {
+   "key": "byp_eff",
+   "name": "BYP EFF",
+   "min": 0,
+   "max": 10,
+   "default": 10
+  },
+  {
+   "key": "f1_freq",
+   "name": "FREQ 1",
+   "min": 1,
+   "max": 10,
+   "default": 5
+  },
+  {
+   "key": "f1_env",
+   "name": "ENV 1",
+   "min": -1,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "f1_reso",
+   "name": "RESO 1",
+   "min": 1,
+   "max": 10,
+   "default": 5
+  },
+  {
+   "key": "f1_lbh",
+   "name": "LBH 1",
+   "min": 0,
+   "max": 10,
+   "default": 0
+  },
+  {
+   "key": "f1_corr",
+   "name": "CORR 1",
+   "min": 0,
+   "max": 10,
+   "default": 5
+  },
+  {
+   "key": "harm",
+   "name": "HARM.",
+   "options": [
+    "FREE",
+    "1",
+    "1.5",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "16"
+   ],
+   "default": "FREE"
+  },
+  {
+   "key": "f2_freq",
+   "name": "FREQ 2",
+   "min": 1,
+   "max": 10,
+   "default": 5
+  },
+  {
+   "key": "f2_env",
+   "name": "ENV 2",
+   "min": -1,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "f2_reso",
+   "name": "RESO 2",
+   "min": 1,
+   "max": 10,
+   "default": 5
+  },
+  {
+   "key": "f2_lbh",
+   "name": "LBH 2",
+   "min": 0,
+   "max": 10,
+   "default": 0
+  },
+  {
+   "key": "f2_corr",
+   "name": "CORR 2",
+   "min": 0,
+   "max": 10,
+   "default": 5
+  },
+  {
+   "key": "hi_eq",
+   "name": "HI BOOST/CUT",
+   "options": [
+    "HI CUT",
+    "NORMAL",
+    "HI BOOST"
+   ],
+   "default": "NORMAL"
+  },
+  {
+   "key": "sens_lim",
+   "name": "SENSITRIG/LIMIT",
+   "options": [
+    "LIMIT",
+    "NORMAL",
+    "SENSITRIG"
+   ],
+   "default": "NORMAL"
+  },
+  {
+   "key": "transpose",
+   "name": "+OCT/+QUINT",
+   "options": [
+    "+ QUINT",
+    "OFF",
+    "+ OCTAVE"
+   ],
+   "default": "OFF"
+  },
+  {
+   "key": "track",
+   "name": "TRACK",
+   "options": [
+    "TRACK LOW",
+    "OFF",
+    "TRACK"
+   ],
+   "default": "OFF"
+  },
+  {
+   "key": "fm_src_sh",
+   "name": "QUINT/OCT/TRACK",
+   "options": [
+    "TRACK",
+    "OCTAVER",
+    "QUINT"
+   ],
+   "default": "OCTAVER"
+  },
+  {
+   "key": "ar_trig",
+   "name": "AR TRIG",
+   "options": [
+    "FREE",
+    "AR TRIG"
+   ],
+   "default": "FREE"
+  },
+  {
+   "key": "mod_src",
+   "name": "MOD SRC",
+   "options": [
+    "FOLLOWER",
+    "ADSR"
+   ],
+   "default": "ADSR"
+  },
+  {
+   "key": "a_rng",
+   "name": "A RANGE",
+   "options": [
+    "A 3",
+    "A 2",
+    "MIN"
+   ],
+   "default": "MIN"
+  },
+  {
+   "key": "d_rng",
+   "name": "D RANGE",
+   "options": [
+    "MIN",
+    "D 2",
+    "D 3",
+    "D 4"
+   ],
+   "default": "MIN"
+  },
+  {
+   "key": "r_rng",
+   "name": "R RANGE",
+   "options": [
+    "R 6",
+    "R 3",
+    "MIN"
+   ],
+   "default": "MIN"
+  },
+  {
+   "key": "cont_t",
+   "name": "CONT. TIMES",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": "ON"
+  },
+  {
+   "key": "adsr_fast",
+   "name": "ADSR FAST",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": "OFF"
+  },
+  {
+   "key": "ar_on",
+   "name": "AR ON",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": "ON"
+  },
+  {
+   "key": "ar_fast",
+   "name": "AR FAST A",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": "OFF"
+  },
+  {
+   "key": "audio_adsr",
+   "name": "AUDIO ADSR",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": "ON"
+  },
+  {
+   "key": "audio_ar",
+   "name": "AUDIO AR",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": "ON"
+  },
+  {
+   "key": "fol_src",
+   "name": "FOL SRC",
+   "options": [
+    "AM SC",
+    "FM SC",
+    "INTERNAL"
+   ],
+   "default": "INTERNAL"
+  },
+  {
+   "key": "trig_src",
+   "name": "TRIG SRC",
+   "options": [
+    "AM SC",
+    "FM SC",
+    "INTERNAL"
+   ],
+   "default": "INTERNAL"
+  },
+  {
+   "key": "fm_src",
+   "name": "FM SRC",
+   "options": [
+    "INT + SC",
+    "SC",
+    "INTERNAL"
+   ],
+   "default": "INTERNAL"
+  },
+  {
+   "key": "fm_bus",
+   "name": "FM BUS",
+   "options": [
+    "AM IN",
+    "FM IN"
+   ],
+   "default": "FM IN"
+  },
+  {
+   "key": "am_src",
+   "name": "AM SRC",
+   "options": [
+    "SC",
+    "INT (F2)"
+   ],
+   "default": "INT (F2)"
+  },
+  {
+   "key": "am_bus",
+   "name": "AM BUS",
+   "options": [
+    "AM IN",
+    "FM IN"
+   ],
+   "default": "AM IN"
+  },
+  {
+   "key": "lfo_sync",
+   "name": "LFO SYNC",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": "OFF"
+  },
+  {
+   "key": "trim",
+   "name": "TRIM",
+   "min": -72,
+   "max": 0,
+   "default": -27.6,
+   "unit": "dB"
+  },
+  {
+   "key": "noise",
+   "name": "NOISE",
+   "min": 0,
+   "max": 10,
+   "default": 0
+  },
+  {
+   "key": "hum",
+   "name": "HUM",
+   "min": 0,
+   "max": 10,
+   "default": 0
+  },
+  {
+   "key": "fm_bleed",
+   "name": "FM BLD",
+   "min": 0,
+   "max": 10,
+   "default": 0
+  },
+  {
+   "key": "fm_sc",
+   "name": "FM SC",
+   "min": -24,
+   "max": 24,
+   "default": 0,
+   "unit": "dB"
+  },
+  {
+   "key": "am_sc",
+   "name": "AM SC",
+   "min": -24,
+   "max": 24,
+   "default": 0,
+   "unit": "dB"
+  },
+  {
+   "key": "lfo_bleed",
+   "name": "LFO BLD",
+   "min": 0,
+   "max": 10,
+   "default": 0
+  },
+  {
+   "key": "a2spd",
+   "name": "A>SPD",
+   "min": -4,
+   "max": 4,
+   "default": 0
+  },
+  {
+   "key": "a2dep",
+   "name": "A>DEP",
+   "min": -1,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "fol_a",
+   "name": "FOL A",
+   "min": 0,
+   "max": 10,
+   "default": 0
+  },
+  {
+   "key": "fol_r",
+   "name": "FOL R",
+   "min": 0,
+   "max": 10,
+   "default": 0
+  },
+  {
+   "key": "fol_focus",
+   "name": "FOCUS",
+   "min": -1,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "out1_main",
+   "name": "OUT1>M",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "asym",
+   "name": "ASYM",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "wet",
+   "name": "WET",
+   "min": -24,
+   "max": 24,
+   "default": 0,
+   "unit": "dB"
+  },
+  {
+   "key": "output",
+   "name": "OUTPUT",
+   "min": -24,
+   "max": 24,
+   "default": 0,
+   "unit": "dB"
+  },
+  {
+   "key": "eq_low",
+   "name": "EQ LOW",
+   "min": -24,
+   "max": 12,
+   "default": 0,
+   "unit": "dB"
+  },
+  {
+   "key": "eq_mid",
+   "name": "EQ MID",
+   "min": -24,
+   "max": 12,
+   "default": 0,
+   "unit": "dB"
+  },
+  {
+   "key": "eq_hi",
+   "name": "EQ HI",
+   "min": -24,
+   "max": 12,
+   "default": 0,
+   "unit": "dB"
+  },
+  {
+   "key": "eq_lof",
+   "name": "LO FRQ",
+   "min": 20,
+   "max": 1000,
+   "default": 250,
+   "unit": "Hz"
+  },
+  {
+   "key": "eq_hif",
+   "name": "HI FRQ",
+   "min": 1000,
+   "max": 16000,
+   "default": 2500,
+   "unit": "Hz"
+  },
+  {
+   "key": "width",
+   "name": "WIDTH",
+   "min": 0,
+   "max": 2,
+   "default": 1
+  },
+  {
+   "key": "ceiling",
+   "name": "CEIL.",
+   "min": -24,
+   "max": 0,
+   "default": -1,
+   "unit": "dB"
+  },
+  {
+   "key": "character",
+   "name": "CHARACTER",
+   "options": [
+    "CLEAN",
+    "MEASURED",
+    "AGED",
+    "CUSTOM"
+   ],
+   "default": "CLEAN"
+  },
+  {
+   "key": "voicing",
+   "name": "VOICING",
+   "options": [
+    "FILTER/MOD",
+    "LFO REF",
+    "ADSR REF",
+    "FOL REF",
+    "FM REF",
+    "REF 961"
+   ],
+   "default": "FILTER/MOD"
+  },
+  {
+   "key": "outputs",
+   "name": "OUTPUTS",
+   "options": [
+    "OUT1 L MAIN R",
+    "MAIN",
+    "OUT1"
+   ],
+   "default": "OUT1 L MAIN R"
+  },
+  {
+   "key": "quality",
+   "name": "QUALITY",
+   "options": [
+    "HIGH",
+    "MID",
+    "LOW"
+   ],
+   "default": "MID"
+  },
+  {
+   "key": "eco",
+   "name": "ECO",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": "OFF"
+  },
+  {
+   "key": "safety",
+   "name": "SAFETY",
+   "options": [
+    "OFF",
+    "LIMIT",
+    "SOFT CLIP",
+    "HARD CLIP"
+   ],
+   "default": "OFF"
+  },
+  {
+   "key": "mono_in",
+   "name": "MONO IN",
+   "options": [
+    "L+R",
+    "R",
+    "L"
+   ],
+   "default": "L"
+  },
+  {
+   "key": "stereo_in",
+   "name": "STEREO IN",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": "OFF"
+  },
+  {
+   "key": "stereo_out",
+   "name": "STEREO OUT",
+   "options": [
+    "OUT1",
+    "MAIN"
+   ],
+   "default": "MAIN"
+  },
+  {
+   "key": "curve",
+   "name": "CURVE",
+   "options": [
+    "EQ POWER",
+    "LINEAR"
+   ],
+   "default": "EQ POWER"
+  },
+  {
+   "key": "pre_eq",
+   "name": "PRE EQ",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": "OFF"
+  },
+  {
+   "key": "power",
+   "name": "POWER",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": "ON"
+  },
+  {
+   "key": "preset",
+   "name": "PRESET",
+   "min": 0,
+   "max": 9998,
+   "default": 0,
+   "display": "int",
+   "nudge_pct": 2
+  },
+  {
+   "key": "preset_name",
+   "name": "PRESET NAME",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "ps_prev",
+   "name": "PREV",
+   "type": "trigger",
+   "momentary": true
+  },
+  {
+   "key": "ps_next",
+   "name": "NEXT",
+   "type": "trigger",
+   "momentary": true
+  },
+  {
+   "key": "ps_prev10",
+   "name": "-10",
+   "type": "trigger",
+   "momentary": true
+  },
+  {
+   "key": "ps_next10",
+   "name": "+10",
+   "type": "trigger",
+   "momentary": true
+  },
+  {
+   "key": "ps_save",
+   "name": "SAVE NEW",
+   "type": "trigger",
+   "momentary": true
+  },
+  {
+   "key": "ps_over",
+   "name": "OVERWRITE",
+   "type": "trigger",
+   "momentary": true
+  },
+  {
+   "key": "ps_del",
+   "name": "DELETE",
+   "type": "trigger",
+   "momentary": true
+  },
+  {
+   "key": "pl_1",
+   "name": "SLOT 1",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "pl_2",
+   "name": "SLOT 2",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "pl_3",
+   "name": "SLOT 3",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "pl_4",
+   "name": "SLOT 4",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "pl_5",
+   "name": "SLOT 5",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "pl_6",
+   "name": "SLOT 6",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "pl_7",
+   "name": "SLOT 7",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "pl_8",
+   "name": "SLOT 8",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "pl_9",
+   "name": "SLOT 9",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "pl_10",
+   "name": "SLOT 10",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "pl_11",
+   "name": "SLOT 11",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "pl_12",
+   "name": "SLOT 12",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "ps_page",
+   "name": "PAGE",
+   "min": 0,
+   "max": 833,
+   "default": 0,
+   "display": "int",
+   "nudge_pct": 2
+  },
+  {
+   "key": "ps_page_prev",
+   "name": "PAGE <",
+   "type": "trigger",
+   "momentary": true
+  },
+  {
+   "key": "ps_page_next",
+   "name": "PAGE >",
+   "type": "trigger",
+   "momentary": true
+  },
+  {
+   "key": "ps_page_txt",
+   "name": "PAGE TEXT",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "hdr_freq",
+   "name": "FREQ",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "hdr_in",
+   "name": "IN",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "eff_on",
+   "name": "EFF ON",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": "ON"
+  }
+ ]
+}

@@ -1,0 +1,1053 @@
+[
+ {
+  "id": "p3img1",
+  "t": "img",
+  "name": "Layer 4.png",
+  "nw": 1307,
+  "nh": 631,
+  "ar": 0.4827850038255547,
+  "x": -8,
+  "y": -40,
+  "w": 1308,
+  "h": 631,
+  "pg": 3,
+  "src": "img1"
+ },
+ {
+  "id": "p2img1",
+  "t": "img",
+  "name": "Layer 4.png",
+  "nw": 1307,
+  "nh": 631,
+  "ar": 0.4827850038255547,
+  "x": -8,
+  "y": -40,
+  "w": 1308,
+  "h": 631,
+  "pg": 2,
+  "src": "img1"
+ },
+ {
+  "id": "p2k1",
+  "pg": 2,
+  "t": "knob",
+  "label": "TRIM",
+  "param": "Zuspielpegel dB",
+  "ring": "vee",
+  "knob": "small_teal",
+  "x": 27,
+  "y": 29,
+  "w": 92,
+  "h": 92
+ },
+ {
+  "id": "p2l1",
+  "pg": 2,
+  "t": "lab",
+  "text": "TRIM",
+  "fs": 36,
+  "x": 2,
+  "y": -5,
+  "w": 142,
+  "h": 40
+ },
+ {
+  "id": "p2k2",
+  "pg": 2,
+  "t": "knob",
+  "label": "NOISE",
+  "param": "Input Rauschen",
+  "ring": "scale",
+  "knob": "small_teal",
+  "x": 169,
+  "y": 29,
+  "w": 92,
+  "h": 92
+ },
+ {
+  "id": "p2l2",
+  "pg": 2,
+  "t": "lab",
+  "text": "NOISE",
+  "fs": 36,
+  "x": 144,
+  "y": -5,
+  "w": 142,
+  "h": 40
+ },
+ {
+  "id": "p2k3",
+  "pg": 2,
+  "t": "knob",
+  "label": "HUM",
+  "param": "Input Hum",
+  "ring": "scale",
+  "knob": "small_teal",
+  "x": 311,
+  "y": 29,
+  "w": 92,
+  "h": 92
+ },
+ {
+  "id": "p2l3",
+  "pg": 2,
+  "t": "lab",
+  "text": "HUM",
+  "fs": 36,
+  "x": 288,
+  "y": -5,
+  "w": 142,
+  "h": 40
+ },
+ {
+  "id": "p2k4",
+  "pg": 2,
+  "t": "knob",
+  "label": "FM BLD",
+  "param": "FM Durchschlag",
+  "ring": "scale",
+  "knob": "small_cyan",
+  "x": 453,
+  "y": 29,
+  "w": 92,
+  "h": 92
+ },
+ {
+  "id": "p2l4",
+  "pg": 2,
+  "t": "lab",
+  "text": "FM BLD",
+  "fs": 36,
+  "x": 428,
+  "y": -5,
+  "w": 142,
+  "h": 40
+ },
+ {
+  "id": "p2k5",
+  "pg": 2,
+  "t": "knob",
+  "label": "FM SC",
+  "param": "FM Sidechain Pegel",
+  "ring": "vee",
+  "knob": "small_cyan",
+  "x": 595,
+  "y": 29,
+  "w": 92,
+  "h": 92
+ },
+ {
+  "id": "p2l5",
+  "pg": 2,
+  "t": "lab",
+  "text": "FM SC",
+  "fs": 36,
+  "x": 572,
+  "y": -5,
+  "w": 142,
+  "h": 40
+ },
+ {
+  "id": "p2k6",
+  "pg": 2,
+  "t": "knob",
+  "label": "AM SC",
+  "param": "AM Sidechain Pegel",
+  "ring": "vee",
+  "knob": "small_teal",
+  "x": 737,
+  "y": 29,
+  "w": 92,
+  "h": 92
+ },
+ {
+  "id": "p2l6",
+  "pg": 2,
+  "t": "lab",
+  "text": "AM SC",
+  "fs": 36,
+  "x": 712,
+  "y": -5,
+  "w": 142,
+  "h": 40
+ },
+ {
+  "id": "p2k7",
+  "pg": 2,
+  "t": "knob",
+  "label": "LFO BLD",
+  "param": "LFO Bleed",
+  "ring": "scale",
+  "knob": "small_cyan",
+  "x": 879,
+  "y": 29,
+  "w": 92,
+  "h": 92
+ },
+ {
+  "id": "p2l7",
+  "pg": 2,
+  "t": "lab",
+  "text": "LFO BLD",
+  "fs": 36,
+  "x": 854,
+  "y": -5,
+  "w": 142,
+  "h": 40
+ },
+ {
+  "id": "p2k8",
+  "pg": 2,
+  "t": "knob",
+  "label": "A>SPD",
+  "param": "ADSR to LFO Speed",
+  "ring": "vee",
+  "knob": "small_yellow",
+  "x": 1021,
+  "y": 29,
+  "w": 92,
+  "h": 92
+ },
+ {
+  "id": "p2l8",
+  "pg": 2,
+  "t": "lab",
+  "text": "A>SPD",
+  "fs": 36,
+  "x": 997,
+  "y": -5,
+  "w": 142,
+  "h": 40
+ },
+ {
+  "id": "p2k9",
+  "pg": 2,
+  "t": "knob",
+  "label": "A>DEP",
+  "param": "ADSR to LFO Depth",
+  "ring": "vee",
+  "knob": "small_yellow",
+  "x": 1163,
+  "y": 29,
+  "w": 92,
+  "h": 92
+ },
+ {
+  "id": "p2l9",
+  "pg": 2,
+  "t": "lab",
+  "text": "A>DEP",
+  "fs": 36,
+  "x": 1138,
+  "y": -5,
+  "w": 142,
+  "h": 40
+ },
+ {
+  "id": "p2k10",
+  "pg": 2,
+  "t": "knob",
+  "label": "FOL A",
+  "param": "Follower Attack",
+  "ring": "scale",
+  "knob": "small_yellow",
+  "x": 27,
+  "y": 157,
+  "w": 92,
+  "h": 92
+ },
+ {
+  "id": "p2l10",
+  "pg": 2,
+  "t": "lab",
+  "text": "FOL A",
+  "fs": 36,
+  "x": 2,
+  "y": 132,
+  "w": 142,
+  "h": 40
+ },
+ {
+  "id": "p2k11",
+  "pg": 2,
+  "t": "knob",
+  "label": "FOL R",
+  "param": "Follower Release",
+  "ring": "scale",
+  "knob": "small_yellow",
+  "x": 169,
+  "y": 157,
+  "w": 92,
+  "h": 92
+ },
+ {
+  "id": "p2l11",
+  "pg": 2,
+  "t": "lab",
+  "text": "FOL R",
+  "fs": 36,
+  "x": 144,
+  "y": 124,
+  "w": 142,
+  "h": 40
+ },
+ {
+  "id": "p2k12",
+  "pg": 2,
+  "t": "knob",
+  "label": "FOCUS",
+  "param": "Follower Focus",
+  "ring": "vee",
+  "knob": "small_yellow",
+  "x": 311,
+  "y": 157,
+  "w": 92,
+  "h": 92
+ },
+ {
+  "id": "p2l12",
+  "pg": 2,
+  "t": "lab",
+  "text": "FOCUS",
+  "fs": 36,
+  "x": 288,
+  "y": 124,
+  "w": 142,
+  "h": 40
+ },
+ {
+  "id": "p2k13",
+  "pg": 2,
+  "t": "knob",
+  "label": "OUT1>M",
+  "param": "Out1 to Main",
+  "ring": "gauge",
+  "knob": "small_orange2",
+  "x": 453,
+  "y": 157,
+  "w": 92,
+  "h": 92
+ },
+ {
+  "id": "p2l13",
+  "pg": 2,
+  "t": "lab",
+  "text": "OUT1>M",
+  "fs": 36,
+  "x": 428,
+  "y": 124,
+  "w": 142,
+  "h": 40
+ },
+ {
+  "id": "p2k14",
+  "pg": 2,
+  "t": "knob",
+  "label": "ASYM",
+  "param": "Out1 Asymmetrie",
+  "ring": "gauge",
+  "knob": "small_white",
+  "x": 595,
+  "y": 157,
+  "w": 92,
+  "h": 92
+ },
+ {
+  "id": "p2l14",
+  "pg": 2,
+  "t": "lab",
+  "text": "ASYM",
+  "fs": 36,
+  "x": 570,
+  "y": 124,
+  "w": 142,
+  "h": 40
+ },
+ {
+  "id": "p2k15",
+  "pg": 2,
+  "t": "knob",
+  "label": "WET",
+  "param": "Wet Level dB",
+  "ring": "vee",
+  "knob": "small_white",
+  "x": 737,
+  "y": 153,
+  "w": 92,
+  "h": 92
+ },
+ {
+  "id": "p2l15",
+  "pg": 2,
+  "t": "lab",
+  "text": "WET",
+  "fs": 36,
+  "x": 714,
+  "y": 134,
+  "w": 142,
+  "h": 40
+ },
+ {
+  "id": "p2k16",
+  "pg": 2,
+  "t": "knob",
+  "label": "OUTPUT",
+  "param": "Ausgangspegel dB",
+  "ring": "vee",
+  "knob": "small_white",
+  "x": 884,
+  "y": 161,
+  "w": 92,
+  "h": 92
+ },
+ {
+  "id": "p2l16",
+  "pg": 2,
+  "t": "lab",
+  "text": "OUTPUT",
+  "fs": 36,
+  "x": 858,
+  "y": 134,
+  "w": 142,
+  "h": 40
+ },
+ {
+  "id": "p2k17",
+  "pg": 2,
+  "t": "knob",
+  "label": "EQ LOW",
+  "param": "Pre EQ Low dB",
+  "ring": "vee",
+  "knob": "small_white",
+  "x": 27,
+  "y": 292,
+  "w": 92,
+  "h": 92
+ },
+ {
+  "id": "p2l17",
+  "pg": 2,
+  "t": "lab",
+  "text": "EQ LOW",
+  "fs": 36,
+  "x": 2,
+  "y": 260,
+  "w": 142,
+  "h": 40
+ },
+ {
+  "id": "p2k18",
+  "pg": 2,
+  "t": "knob",
+  "label": "EQ MID",
+  "param": "Pre EQ Mid dB",
+  "ring": "vee",
+  "knob": "small_white",
+  "x": 169,
+  "y": 292,
+  "w": 92,
+  "h": 92
+ },
+ {
+  "id": "p2l18",
+  "pg": 2,
+  "t": "lab",
+  "text": "EQ MID",
+  "fs": 36,
+  "x": 144,
+  "y": 260,
+  "w": 142,
+  "h": 40
+ },
+ {
+  "id": "p2k19",
+  "pg": 2,
+  "t": "knob",
+  "label": "EQ HI",
+  "param": "Pre EQ High dB",
+  "ring": "vee",
+  "knob": "small_white",
+  "x": 311,
+  "y": 292,
+  "w": 92,
+  "h": 92
+ },
+ {
+  "id": "p2l19",
+  "pg": 2,
+  "t": "lab",
+  "text": "EQ HI",
+  "fs": 36,
+  "x": 286,
+  "y": 260,
+  "w": 142,
+  "h": 40
+ },
+ {
+  "id": "p2k20",
+  "pg": 2,
+  "t": "knob",
+  "label": "LO FRQ",
+  "param": "Pre EQ Low Frequency",
+  "ring": "gauge",
+  "knob": "small_white",
+  "x": 453,
+  "y": 292,
+  "w": 92,
+  "h": 92
+ },
+ {
+  "id": "p2l20",
+  "pg": 2,
+  "t": "lab",
+  "text": "LO FRQ",
+  "fs": 36,
+  "x": 430,
+  "y": 260,
+  "w": 142,
+  "h": 40
+ },
+ {
+  "id": "p2k21",
+  "pg": 2,
+  "t": "knob",
+  "label": "HI FRQ",
+  "param": "Pre EQ High Frequency",
+  "ring": "gauge",
+  "knob": "small_white",
+  "x": 595,
+  "y": 292,
+  "w": 92,
+  "h": 92
+ },
+ {
+  "id": "p2l21",
+  "pg": 2,
+  "t": "lab",
+  "text": "HI FRQ",
+  "fs": 36,
+  "x": 571,
+  "y": 270,
+  "w": 142,
+  "h": 40
+ },
+ {
+  "id": "p2k22",
+  "pg": 2,
+  "t": "knob",
+  "label": "WIDTH",
+  "param": "Stereo Width",
+  "ring": "vee",
+  "knob": "small_white",
+  "x": 27,
+  "y": 461,
+  "w": 92,
+  "h": 92
+ },
+ {
+  "id": "p2l22",
+  "pg": 2,
+  "t": "lab",
+  "text": "WIDTH",
+  "fs": 36,
+  "x": 2,
+  "y": 428,
+  "w": 142,
+  "h": 40
+ },
+ {
+  "id": "p2k23",
+  "pg": 2,
+  "t": "knob",
+  "label": "CEIL.",
+  "param": "Output Ceiling",
+  "ring": "gauge",
+  "knob": "small_white",
+  "x": 169,
+  "y": 461,
+  "w": 92,
+  "h": 92
+ },
+ {
+  "id": "p2l23",
+  "pg": 2,
+  "t": "lab",
+  "text": "CEIL.",
+  "fs": 36,
+  "x": 144,
+  "y": 428,
+  "w": 142,
+  "h": 40
+ },
+ {
+  "id": "p2t1",
+  "pg": 2,
+  "t": "tile",
+  "title": "MOD SRC",
+  "lines": [
+   "ADSR",
+   "FOLLOWER"
+  ],
+  "on": 0,
+  "param": "Envelope Follower",
+  "x": 1056,
+  "y": 136,
+  "w": 153,
+  "h": 106
+ },
+ {
+  "id": "p2t2",
+  "pg": 2,
+  "t": "tile",
+  "title": "A RANGE",
+  "lines": [
+   "MIN",
+   "A 2",
+   "A 3"
+  ],
+  "on": 0,
+  "param": "ADSR Attack",
+  "x": 1064,
+  "y": 256,
+  "w": 134,
+  "h": 136
+ },
+ {
+  "id": "p2t3",
+  "pg": 2,
+  "t": "tile",
+  "title": "D RANGE",
+  "lines": [
+   "MIN",
+   "D 2",
+   "D 3",
+   "D 4"
+  ],
+  "on": 0,
+  "param": "ADSR Decay",
+  "x": 912,
+  "y": 312,
+  "w": 134,
+  "h": 166
+ },
+ {
+  "id": "p2t4",
+  "pg": 2,
+  "t": "tile",
+  "title": "R RANGE",
+  "lines": [
+   "MIN",
+   "R 3",
+   "R 6"
+  ],
+  "on": 0,
+  "param": "ADSR Release",
+  "x": 290,
+  "y": 431,
+  "w": 134,
+  "h": 136
+ },
+ {
+  "id": "p2t5",
+  "pg": 2,
+  "t": "tile",
+  "title": null,
+  "lines": [
+   "CONT. TIMES"
+  ],
+  "on": 1,
+  "param": "ADSR Continuous Times",
+  "x": 1050,
+  "y": 472,
+  "w": 172,
+  "h": 70
+ },
+ {
+  "id": "p2t6",
+  "pg": 2,
+  "t": "tile",
+  "title": null,
+  "lines": [
+   "ADSR FAST"
+  ],
+  "on": 0,
+  "param": "ADSR Fast",
+  "x": 424,
+  "y": 431,
+  "w": 151,
+  "h": 70
+ },
+ {
+  "id": "p2t7",
+  "pg": 2,
+  "t": "tile",
+  "title": null,
+  "lines": [
+   "AR ON"
+  ],
+  "on": 1,
+  "param": "AR MIDI",
+  "x": 747,
+  "y": 394,
+  "w": 134,
+  "h": 70
+ },
+ {
+  "id": "p2t8",
+  "pg": 2,
+  "t": "tile",
+  "title": null,
+  "lines": [
+   "AR FAST A"
+  ],
+  "on": 0,
+  "param": "AR Fast Attack",
+  "x": 744,
+  "y": 256,
+  "w": 141,
+  "h": 70
+ },
+ {
+  "id": "p2t9",
+  "pg": 2,
+  "t": "tile",
+  "title": null,
+  "lines": [
+   "AUDIO ADSR"
+  ],
+  "on": 1,
+  "param": "Audio Trigger ADSR",
+  "x": 1047,
+  "y": 392,
+  "w": 168,
+  "h": 70
+ },
+ {
+  "id": "p2t10",
+  "pg": 2,
+  "t": "tile",
+  "title": null,
+  "lines": [
+   "AUDIO AR"
+  ],
+  "on": 1,
+  "param": "Audio Trigger AR",
+  "x": 746,
+  "y": 464,
+  "w": 137,
+  "h": 70
+ },
+ {
+  "id": "p3t1",
+  "pg": 3,
+  "t": "tile",
+  "title": "FOL SRC",
+  "lines": [
+   "INTERNAL",
+   "FM SC",
+   "AM SC"
+  ],
+  "on": 0,
+  "param": "Follower Source",
+  "x": 2,
+  "y": 0,
+  "w": 142,
+  "h": 136
+ },
+ {
+  "id": "p3t2",
+  "pg": 3,
+  "t": "tile",
+  "title": "TRIG SRC",
+  "lines": [
+   "INTERNAL",
+   "FM SC",
+   "AM SC"
+  ],
+  "on": 0,
+  "param": "ADSR Trigger Source",
+  "x": 144,
+  "y": 0,
+  "w": 142,
+  "h": 136
+ },
+ {
+  "id": "p3t3",
+  "pg": 3,
+  "t": "tile",
+  "title": "FM SRC",
+  "lines": [
+   "INTERNAL",
+   "SC",
+   "INT + SC"
+  ],
+  "on": 0,
+  "param": "FM Quelle",
+  "x": 286,
+  "y": 0,
+  "w": 142,
+  "h": 136
+ },
+ {
+  "id": "p3t4",
+  "pg": 3,
+  "t": "tile",
+  "title": "FM BUS",
+  "lines": [
+   "FM IN",
+   "AM IN"
+  ],
+  "on": 0,
+  "param": "FM Sidechain Bus",
+  "x": 432,
+  "y": 0,
+  "w": 134,
+  "h": 106
+ },
+ {
+  "id": "p3t5",
+  "pg": 3,
+  "t": "tile",
+  "title": "AM SRC",
+  "lines": [
+   "INT (F2)",
+   "SC"
+  ],
+  "on": 0,
+  "param": "AM Quelle",
+  "x": 574,
+  "y": 0,
+  "w": 134,
+  "h": 106
+ },
+ {
+  "id": "p3t6",
+  "pg": 3,
+  "t": "tile",
+  "title": "AM BUS",
+  "lines": [
+   "FM IN",
+   "AM IN"
+  ],
+  "on": 1,
+  "param": "AM Sidechain Bus",
+  "x": 716,
+  "y": 0,
+  "w": 134,
+  "h": 106
+ },
+ {
+  "id": "p3t7",
+  "pg": 3,
+  "t": "tile",
+  "title": "CHARACTER",
+  "lines": [
+   "CLEAN",
+   "MEASURED",
+   "AGED",
+   "CUSTOM"
+  ],
+  "on": 0,
+  "param": "Hardware Character",
+  "x": 986,
+  "y": 0,
+  "w": 163,
+  "h": 166
+ },
+ {
+  "id": "p3t8",
+  "pg": 3,
+  "t": "tile",
+  "title": "VOICING",
+  "lines": [
+   "FILTER/MOD",
+   "LFO REF",
+   "ADSR REF",
+   "FOL REF",
+   "FM REF",
+   "REF 961"
+  ],
+  "on": 0,
+  "param": "Klangstand",
+  "x": 556,
+  "y": 127,
+  "w": 170,
+  "h": 226
+ },
+ {
+  "id": "p3t9",
+  "pg": 3,
+  "t": "tile",
+  "title": "OUTPUTS",
+  "lines": [
+   "OUT1",
+   "MAIN",
+   "OUT1 L MAIN R"
+  ],
+  "on": 2,
+  "param": "Ausgang",
+  "x": 116,
+  "y": 262,
+  "w": 197,
+  "h": 136
+ },
+ {
+  "id": "p3t10",
+  "pg": 3,
+  "t": "tile",
+  "title": "QUALITY",
+  "lines": [
+   "LOW",
+   "MID",
+   "HIGH"
+  ],
+  "on": 2,
+  "param": "Filter Quality",
+  "x": 6,
+  "y": 431,
+  "w": 134,
+  "h": 136
+ },
+ {
+  "id": "p3t11",
+  "pg": 3,
+  "t": "tile",
+  "title": null,
+  "lines": [
+   "ECO"
+  ],
+  "on": 0,
+  "param": "Eco Processing",
+  "x": 148,
+  "y": 431,
+  "w": 134,
+  "h": 70
+ },
+ {
+  "id": "p3t12",
+  "pg": 3,
+  "t": "tile",
+  "title": "SAFETY",
+  "lines": [
+   "OFF",
+   "LIMIT",
+   "SOFT CLIP",
+   "HARD CLIP"
+  ],
+  "on": 0,
+  "param": "Output Safety",
+  "x": 740,
+  "y": 394,
+  "w": 147,
+  "h": 166
+ },
+ {
+  "id": "p3t13",
+  "pg": 3,
+  "t": "tile",
+  "title": "MONO IN",
+  "lines": [
+   "L",
+   "R",
+   "L+R"
+  ],
+  "on": 0,
+  "param": "Mono Input",
+  "x": 290,
+  "y": 431,
+  "w": 134,
+  "h": 136
+ },
+ {
+  "id": "p3t14",
+  "pg": 3,
+  "t": "tile",
+  "title": null,
+  "lines": [
+   "STEREO IN"
+  ],
+  "on": 0,
+  "param": "Stereo Input",
+  "x": 426,
+  "y": 431,
+  "w": 147,
+  "h": 70
+ },
+ {
+  "id": "p3t15",
+  "pg": 3,
+  "t": "tile",
+  "title": "STEREO OUT",
+  "lines": [
+   "MAIN",
+   "OUT1"
+  ],
+  "on": 0,
+  "param": "Stereo Output",
+  "x": 1046,
+  "y": 256,
+  "w": 169,
+  "h": 106
+ },
+ {
+  "id": "p3t16",
+  "pg": 3,
+  "t": "tile",
+  "title": "CURVE",
+  "lines": [
+   "LINEAR",
+   "EQ POWER"
+  ],
+  "on": 1,
+  "param": "Dry Wet Curve",
+  "x": 904,
+  "y": 416,
+  "w": 150,
+  "h": 106
+ },
+ {
+  "id": "p3t17",
+  "pg": 3,
+  "t": "tile",
+  "title": null,
+  "lines": [
+   "PRE EQ"
+  ],
+  "on": 0,
+  "param": "Wet Pre EQ",
+  "x": 912,
+  "y": 312,
+  "w": 134,
+  "h": 70
+ },
+ {
+  "id": "p3t18",
+  "pg": 3,
+  "t": "tile",
+  "title": null,
+  "lines": [
+   "LFO SYNC"
+  ],
+  "on": 0,
+  "param": "LFO Tempo Sync",
+  "x": 1068,
+  "y": 472,
+  "w": 135,
+  "h": 70
+ },
+ {
+  "id": "p3t19",
+  "pg": 3,
+  "t": "tile",
+  "title": null,
+  "lines": [
+   "POWER"
+  ],
+  "on": 1,
+  "param": "Bypass",
+  "x": 747,
+  "y": 112,
+  "w": 134,
+  "h": 70
+ }
+]

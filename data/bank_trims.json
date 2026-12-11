@@ -1,0 +1,276 @@
+{
+ "BURN HARMONICS": {
+  "output": 16.789829722026656,
+  "limit": 1
+ },
+ "HIGHPASS HAZE": {
+  "output": 11.365579092693224
+ },
+ "OCTAVE LOCK": {
+  "output": 10.526789429727051
+ },
+ "FIFTH LOCK": {
+  "output": 14.473371956649707
+ },
+ "SUB HARMONIC 4": {
+  "output": 1.9722044014133502
+ },
+ "SIXTEEN DOWN": {
+  "output": 7.064930427260824
+ },
+ "TUBE BREATH": {
+  "output": 15.291607223192845
+ },
+ "ROUND BASS": {
+  "output": 0.6542431279500711
+ },
+ "BASS WOBBLE": {
+  "output": 1.7407971421538777,
+  "limit": 1
+ },
+ "BASS FOLLOW": {
+  "output": 4.239981260534162
+ },
+ "HAT FIZZ": {
+  "output": 5.200745995468811
+ },
+ "DRUM AM RING": {
+  "output": 2.099102415819095
+ },
+ "DIRTY PADS": {
+  "output": 8.567785930855027
+ },
+ "GLACIAL": {
+  "output": 16.77811306051595
+ },
+ "SWELL ADSR": {
+  "output": 8.842616433345349
+ },
+ "PLUS QUINT DIRT": {
+  "output": 9.38474724961737
+ },
+ "FM TRACKED": {
+  "output": 5.618781523052476
+ },
+ "AM RING": {
+  "output": -0.07226572811236309
+ },
+ "AM SIDECHAIN R": {
+  "output": 13.92949442395371
+ },
+ "LFO AUDIO FM": {
+  "output": 10.101433928011215
+ },
+ "LFO SYNC 1 BAR": {
+  "output": 8.529106726891108
+ },
+ "LFO SYNC 1/8": {
+  "output": 18.268864912520343
+ },
+ "FOL HATS FOCUS": {
+  "output": 9.731712454540954
+ },
+ "GATED STABS": {
+  "output": 11.999934120556695
+ },
+ "HI CUT WARM": {
+  "output": 12.60775122660862
+ },
+ "LIMIT SELF OSC": {
+  "output": 5.637170151820101
+ },
+ "MAX VAR 01": {
+  "output": 4.2483722521707605
+ },
+ "SHERMAN CLASSIC": {
+  "output": 4.552408064633138
+ },
+ "SCREAM SERIAL": {
+  "output": 4.6958954559545685,
+  "limit": 1
+ },
+ "DUAL BANDPASS": {
+  "output": 4.1829273163148635
+ },
+ "ACID BASS": {
+  "output": 0.5421024124400269
+ },
+ "SUB TRACKER": {
+  "output": 6.985784267162883
+ },
+ "DRUM SMASH": {
+  "output": 4.457534207699059
+ },
+ "KICK THUMP": {
+  "output": 3.887782287586351
+ },
+ "SNARE CRACK": {
+  "output": 6.9195025475081255
+ },
+ "SLOW SWEEP": {
+  "output": 6.294962583919883
+ },
+ "PAD FOLLOW SOFT": {
+  "output": 16.38472925809195
+ },
+ "STRING SENSITRIG": {
+  "output": 5.66800107838608
+ },
+ "AM BROKEN": {
+  "output": 4.186848098141841
+ },
+ "LFO TREMBLE": {
+  "output": 7.567214778975108
+ },
+ "LFO RESTART AR": {
+  "output": 10.910312000444996
+ },
+ "FOL BASS FOCUS": {
+  "output": 9.314073474609767
+ },
+ "HI BOOST BITE": {
+  "output": 17.93828817183944
+ },
+ "PARALLEL BLEND": {
+  "output": 15.686375370031215
+ },
+ "WIDE SPLIT": {
+  "output": -0.9039120590019181
+ },
+ "TRACK LEAD": {
+  "output": 12.948486317030873
+ },
+ "FM QUINT": {
+  "output": 4.804295665328324,
+  "limit": 1
+ },
+ "LFO SLOW WAH": {
+  "output": 9.994981864015806
+ },
+ "MAX DRIVE": {
+  "output": 2.3852751438844386,
+  "limit": 1
+ },
+ "MAIN ONLY MONO": {
+  "output": 15.48114724805415
+ },
+ "SOFT CLIPPED": {
+  "output": 3.0220992103613487
+ },
+ "BREAK PUMP": {
+  "output": 11.088566700128037
+ },
+ "PLUS OCTAVE": {
+  "output": 1.341618538230719
+ },
+ "FOLLOW INVERTED": {
+  "output": 12.954615388126037
+ },
+ "PLUCK UP NEG": {
+  "output": 18.55806820950241
+ },
+ "SLOW ATK OPEN": {
+  "output": 8.715973504456977,
+  "limit": 1
+ },
+ "HUMMING BOX": {
+  "output": 7.437004993713536
+ },
+ "ASYM OUT1 FUZZ": {
+  "output": 13.423367151648751
+ },
+ "PRE EQ THIN": {
+  "output": 4.387164405502819
+ },
+ "LOOP CRUNCH": {
+  "output": 4.203389362265433
+ },
+ "FM SIDECHAIN R": {
+  "output": 12.847024834340797
+ },
+ "ADSR SPEEDS LFO": {
+  "output": 3.5139927028570774
+ },
+ "FOLLOW ME": {
+  "output": 3.5431728756312495
+ },
+ "SELF OSC PAIR": {
+  "output": 4.694877496707097,
+  "limit": 1
+ },
+ "SAFE LIMITED": {
+  "output": 9.388598639067247
+ },
+ "OCT FILTERS": {
+  "output": 4.8026705297844
+ },
+ "SWELLS AR": {
+  "output": 10.202692431093134
+ },
+ "PRE EQ FAT": {
+  "output": 8.099875433746295
+ },
+ "AM BELLS": {
+  "output": 2.8213147851625706
+ },
+ "LFO AUDIO BUZZ": {
+  "output": -2.5197943263121445
+ },
+ "VINTAGE MEAS": {
+  "output": -3.397927833164214
+ },
+ "FM GROWL": {
+  "output": 5.129489983227554
+ },
+ "FOL SLOW GLIDE": {
+  "output": 9.793293272472802
+ },
+ "OUT1 ONLY MONO": {
+  "output": 13.3094230312932
+ },
+ "HALF SERIAL": {
+  "output": 4.307676723287088
+ },
+ "STEREO TRUE": {
+  "output": 4.93606547256379
+ },
+ "NOTCH WIDE": {
+  "output": 4.896491017342598
+ },
+ "PHASEY CORR": {
+  "output": 6.429830497125618
+ },
+ "FOLLOW HARD": {
+  "output": 3.1128172402168275
+ },
+ "LONG TAILS": {
+  "output": 9.794868384768051
+ },
+ "AGED UNIT": {
+  "output": 6.121739153980975
+ },
+ "TRACK FIFTH": {
+  "output": 7.026532870208506
+ },
+ "PLUCK DOWN": {
+  "output": 4.161309175906748
+ },
+ "RUBBER BASS": {
+  "output": 3.5675077636688606
+ },
+ "TRACK LO GROWL": {
+  "output": 7.050007761632614
+ },
+ "LFO WOBBLE": {
+  "output": 9.222512031729249
+ },
+ "DRUM FOLLOW": {
+  "output": 4.132512883595329
+ },
+ "FM METAL": {
+  "output": 10.33867456220252
+ },
+ "FM CHAOS": {
+  "output": 4.67645107283052
+ }
+}

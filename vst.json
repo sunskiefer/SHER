@@ -1,0 +1,33 @@
+{
+  "name": "SHER",
+  "vendor": "L'Cronx",
+  "uid": "ShEr",
+  "version": 103,
+  "so": "sher.so",
+  "params": "params.json",
+  "effect": true,
+  "defines": {
+    "HAS_SONG_POS": 1,
+    "PARAM_TEXT_MAX": 40,
+    "MODULE_SUBDIR": "\"data\"",
+    "HAS_DISPLAY_REV": 1,
+    "DISPLAY_REV_NO_UPDATE": 1
+  },
+  "build": {
+    "root": "../mpc-vst-plugins",
+    "sources": [
+      "src/sher.c",
+      "src/sher_dsp.c"
+    ],
+    "cflags": [
+      "-Isrc"
+    ],
+    "libs": [
+      "-lm",
+      "-lpthread"
+    ]
+  },
+  "layout": "layout.conf",
+  "art": "html",
+  "presets": "presets.json"
+}
