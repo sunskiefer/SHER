@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.4 (2026-12-12)
+
+* Builds for both generations of MPC: `SHER-0.1.4-mpc-armv7.zip` (Force and Gen1, unchanged plugin), `SHER-0.1.4-mpc-aarch64.zip` (Gen2: MPC Live III, XL, One G2, Key 37 G2) and `SHER-0.1.4-mpc-sdk.zip` for MPC OS 3.10.1 and later (one plugin folder with both builds, copied by hand into `VST2 Plugins`).
+* The plugin folder carries `plugin.json` (Akai's plugin folder format), so MPC OS 3.10.1 and later list it; the installer knows the `VST2 Plugins` folder and copies cleanly to exFAT drives.
+* The 64-bit build flushes very small numbers to zero like the 32-bit one, so quiet feedback tails cost no extra CPU.
+* No change to the sound, the controls, the pages or the presets.
+
 ## 0.1.3 (2026-12-10)
 
 * Switches and rotary selectors work like knobs: drag up or down on them (or turn their Q-Link) and the lever or selector follows one position per step. No knob is drawn, only the lever.

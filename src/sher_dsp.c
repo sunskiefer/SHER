@@ -315,6 +315,10 @@ void sher_process(sher_core *c, const sher_params *p, const float *inl, const fl
     {   /* flush denormals to zero for this block (VFP keeps them by default; feedback tails would crawl through them) */
         unsigned fpscr; __asm__ volatile("vmrs %0, fpscr" : "=r"(fpscr)); __asm__ volatile("vmsr fpscr, %0" : : "r"(fpscr | (1u << 24)));
     }
+#elif defined(__aarch64__)
+    {   /* same on 64-bit ARM (Gen2): FPCR.FZ, bit 24 */
+        unsigned long fpcr; __asm__ volatile("mrs %0, fpcr" : "=r"(fpcr)); __asm__ volatile("msr fpcr, %0" : : "r"(fpcr | (1ul << 24)));
+    }
 #endif
     blk_t b; block_setup(c, p, &b);
     const float fs = c->fs, dt = 1.f / fs;

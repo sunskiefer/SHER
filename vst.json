@@ -2,7 +2,7 @@
   "name": "SHER",
   "vendor": "L'Cronx",
   "uid": "ShEr",
-  "version": 103,
+  "version": 104,
   "so": "sher.so",
   "params": "params.json",
   "effect": true,

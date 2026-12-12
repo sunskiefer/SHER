@@ -1,8 +1,12 @@
-# SHER user guide (0.1.3)
+# SHER user guide (0.1.4)
+
+**Status:** 0.1.4 is tested offline only (ARM builds run under emulation, sound measured against vørm fb01). It has not yet been tested on a Force or a Gen2 MPC.
+
+**Which zip:** `SHER-0.1.4-mpc-armv7.zip` for the Force and the Gen1 MPCs, `SHER-0.1.4-mpc-aarch64.zip` for the Gen2 MPCs (Live III, XL, One G2, Key 37 G2), or `SHER-0.1.4-mpc-sdk.zip` to copy the plugin folder by hand into `VST2 Plugins` on MPC OS 3.10.1 and later. The armv7 and aarch64 zips have an `INSTALL.md` with the steps.
 
 SHER is an effect. Put it on a track or a return; the left input is the audio, the right input is the sidechain (when a SC source is picked). Three pages: **PANEL**, **MORE**, **PRESET**. The header shows FREQ 1 (the filter 1 cutoff as it moves) and the input level.
 
-Q-Links follow the page: PANEL and MORE have two Q-Link sub-pages each (16 controls per sub-page, in screen order: top left to the right, then down a row; the last slots carry that page's switches), PRESET has PRESET and PAGE. Touch a control and turn the data wheel to change it.
+Q-Links follow the page and every control is on one: PANEL has four Q-Link sub-pages and MORE three (16 controls per sub-page, in screen order: top left to the right, then down a row), PRESET has PRESET and PAGE. Touch a control and turn the data wheel to change it.
 
 ## PANEL
 

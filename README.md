@@ -1,6 +1,6 @@
 # SHER
 
-SHER is a dual analog-style filterbank effect for the Akai Force and MPC OS (VST2, ARMv7), modelled on the Sherman Filterbank 2. Vendor: L'Cronx. Current version: 0.1.3 (offline tested, not yet tested on a Force; see Status).
+SHER is a dual analog-style filterbank effect for the Akai Force and the MPCs (MPC OS, VST2), modelled on the Sherman Filterbank 2. Vendor: L'Cronx. Current version: 0.1.4, for both generations: a 32-bit ARMv7 build (the Force and the Gen1 MPCs), a 64-bit aarch64 build (MPC Live III, XL, One G2, Key 37 G2) and an SDK zip for MPC OS 3.10.1 and later. Offline tested; not yet tested on a Force or a Gen2 MPC (see Status).
 
 The sound is my own code, tuned by measurement against vørm fb01 (verstaerker), a filterbank plugin whose sound I wanted SHER to match. No code from vørm or from Sherman is used. SHER is not affiliated with Sherman or verstaerker; the names are used only to say what it is modelled on.
 
@@ -25,11 +25,19 @@ These are layout pictures made from the skin files, not photos of a Force.
 
 ## Install
 
-Download `SHER-0.1.3-mpc-armv7.zip` from the release, unzip it and follow `INSTALL.md` inside (run `install.sh` on the Force as root, or copy the plugin folder by hand). The installer asks for your Force's address; none is stored in the zip. User presets live in the plugin's `user` folder and are kept on update.
+**Which zip:**
+
+| Device | Zip |
+|---|---|
+| Force, Gen1 MPCs (32-bit), any MPC OS | `SHER-0.1.4-mpc-armv7.zip` |
+| Gen2 MPCs: Live III, XL, One G2, Key 37 G2 (64-bit) | `SHER-0.1.4-mpc-aarch64.zip` |
+| Any MPC on MPC OS 3.10.1 and later, copied by hand | `SHER-0.1.4-mpc-sdk.zip` (both builds in one folder) |
+
+The armv7 or aarch64 zip: unzip it, copy the folder to the device and follow `INSTALL.md` inside (run `install.sh` as root). The installer asks for your device's address; none is stored in the zip. On MPC OS 3.10.1 and later the SDK zip's folder can instead be copied as it is into a `VST2 Plugins` folder, no script. User presets live in the plugin's `user` folder and are kept on update.
 
 ## Status
 
-* 0.1.3: built for ARMv7 (glibc 2.31), wrapper host test run under ARM emulation, sound compared band by band with vørm fb01 (see [docs/MEASUREMENTS.md](docs/MEASUREMENTS.md)). Not yet tested on a Force.
+* 0.1.4: the same plugin as 0.1.3, built for both generations. The ARMv7 and aarch64 builds both pass the wrapper host test under ARM emulation, with the same results, and give bit-identical audio on the same input. Sound compared band by band with vørm fb01 (see [docs/MEASUREMENTS.md](docs/MEASUREMENTS.md)). Not yet tested on a Force or a Gen2 MPC.
 
 ## Docs
 
@@ -46,12 +54,12 @@ Built with the mpc-vst-plugins framework (sunskiefer/mpc-vst-plugins @ 3845bea, 
 2. `python3 tools/gen_fit.py` writes `src/sher_fit.h` from `data/fit_values.json`; `python3 tools/gen_presets.py` writes `presets.json` and `src/sher_presets.h`.
 3. `python3 tools/genlayout.py layout/panel_layout_final_v3.json` writes the page art and `layout.conf`.
 4. `gen_vst.py vst.json` writes `params.h` and the skin.
-5. `python3 -m ziglang cc -target arm-linux-gnueabihf.2.31 -O2 -s -fPIC -shared -fvisibility=hidden -std=gnu11 -Ibuild -I<framework>/wrapper -Isrc src/sher.c src/sher_dsp.c <framework>/wrapper/vst2_wrap.c -lm -lpthread -Wl,--no-undefined -o build/sher.so`
-6. `release.py --user-data user` packs `SHER-<version>-mpc-armv7.zip`.
+5. `python3 -m ziglang cc -target arm-linux-gnueabihf.2.31 -O2 -s -fPIC -shared -fvisibility=hidden -std=gnu11 -Ibuild -I<framework>/wrapper -Isrc src/sher.c src/sher_dsp.c <framework>/wrapper/vst2_wrap.c -lm -lpthread -Wl,--no-undefined -o build/sher.so` (Gen1 / Force), and the same with `-target aarch64-linux-gnu.2.36 -ffp-contract=off` into `build/aarch64/sher.so` (Gen2).
+6. `third_party/mpc-release-tools/release.py --user-data user` once per `.so` packs `SHER-<version>-mpc-armv7.zip` and `-mpc-aarch64.zip`; `third_party/mpc-release-tools/sdk_zip.py` makes `-mpc-sdk.zip` from the two.
 
 ## Licence
 
-SHER's own code and art: PolyForm Noncommercial 1.0.0 (see [LICENSE](LICENSE)). The Titillium Web fonts in `art/fonts` are under the SIL Open Font License (`art/fonts/OFL.txt`). The mpc-vst-plugins wrapper (vst2_wrap.c, compiled into the plugin) belongs to its authors under the MIT License.
+SHER's own code and art: PolyForm Noncommercial 1.0.0 (see [LICENSE](LICENSE)). The Titillium Web fonts in `art/fonts` are under the SIL Open Font License (`art/fonts/OFL.txt`). The mpc-vst-plugins wrapper (vst2_wrap.c, compiled into the plugin) and the packaging tools in `third_party/mpc-release-tools` (open-mpc/mpc-vst-plugins) belong to their authors under the MIT License.
 
 ## Support
 
