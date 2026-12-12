@@ -1,5 +1,8 @@
 # SHER
 
+![SHER PANEL page](docs/screenshots/page_1_panel.png)
+![SHER MORE page](docs/screenshots/page_2_more.png)
+
 SHER is a dual analog-style filterbank effect for the Akai Force and the MPCs (MPC OS, VST2), modelled on the Sherman Filterbank 2. Vendor: L'Cronx. Current version: 0.1.4, for both generations: a 32-bit ARMv7 build (the Force and the Gen1 MPCs), a 64-bit aarch64 build (MPC Live III, XL, One G2, Key 37 G2) and an SDK zip for MPC OS 3.10.1 and later. Offline tested; not yet tested on a Force or a Gen2 MPC (see Status).
 
 The sound is my own code, tuned by measurement against vørm fb01 (verstaerker), a filterbank plugin whose sound I wanted SHER to match. No code from vørm or from Sherman is used. SHER is not affiliated with Sherman or verstaerker; the names are used only to say what it is modelled on.
@@ -17,8 +20,8 @@ The sound is my own code, tuned by measurement against vørm fb01 (verstaerker),
 
 ## The panel
 
-![PANEL](docs/screenshots/page_1_panel.png)
-![MORE](docs/screenshots/page_2_more.png)
+The two pictures at the top are PANEL and MORE; this is PRESET:
+
 ![PRESET](docs/screenshots/page_3_preset.png)
 
 These are layout pictures made from the skin files, not photos of a Force.
